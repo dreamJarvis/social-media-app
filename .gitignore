@@ -12,7 +12,7 @@ client/dist/
 .env
 .env.*
 !.env.example
-config.js
+/config.js
 
 # misc
 .DS_Store
