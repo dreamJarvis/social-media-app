@@ -98,6 +98,8 @@ Recommended free setup: **MongoDB Atlas** for the database and **Render** for th
 4. **Connect → Drivers**: copy the connection string, then add the database name `pingle` and your password:
    `mongodb+srv://USER:PASSWORD@CLUSTER.mongodb.net/pingle?retryWrites=true&w=majority`
 
+> **`querySrv ECONNREFUSED` when running locally on Windows?** Node's DNS resolver on some Windows networks can't do the SRV lookup that `mongodb+srv://` addresses need. Hosting providers aren't affected. Locally, use the cluster's standard address instead: in Atlas choose **Connect → Drivers**, pick an older driver version, and copy the `mongodb://host1,host2,host3/...` string. Remember to add `/pingle` after the hosts.
+
 ### 2. App server: Render
 
 1. Push this repository to GitHub.
