@@ -48,7 +48,7 @@ function AuthShell({ children }) {
           <Logo size={56} />
           <span>pingle</span>
         </div>
-        <p>Share what&apos;s on your mind with the people you follow, and keep up with what they&apos;re sharing.</p>
+        <p>A place to connect for introverts</p>
       </div>
       <div className="auth-panel">{children}</div>
     </div>
