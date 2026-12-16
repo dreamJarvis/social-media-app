@@ -1,0 +1,12 @@
+**/node_modules
+client/dist
+.data
+.env
+.env.*
+.git
+.idea
+.vscode
+**/.idea
+**/.vscode
+server/test
+*.log

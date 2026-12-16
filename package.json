@@ -1,35 +1,27 @@
 {
-  "name": "social-media-app",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "pingle",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Pingle: a social network where people post, follow, like, share and comment.",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "^12.1.0"
+  },
   "scripts": {
-    "serve": "node index",
-    "start": "nodemon index"
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "test": "npm test --workspace server"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/dreamJarvis/social-media-app.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/dreamJarvis/social-media-app/issues"
-  },
-  "homepage": "https://github.com/dreamJarvis/social-media-app#readme",
-  "dependencies": {
-    "@apollo/react-hooks": "^4.0.0",
-    "apollo-server": "^2.24.0",
-    "bcryptjs": "^2.4.3",
-    "graphql": "^15.5.0",
-    "jsonwebtoken": "^8.5.1",
-    "moment": "^2.29.1",
-    "mongoose": "^5.12.7",
-    "react-dom": "^17.0.2"
-  },
-  "devDependencies": {
-    "graphql-tag": "^2.12.4",
-    "nodemon": "^2.0.7"
-  }
+  "license": "ISC"
 }
